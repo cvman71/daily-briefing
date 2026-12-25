@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ko" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>금일 브리핑</title>
+  <style>
+    :root[data-theme="dark"] {
+      --bg: #0f172a; --card: #1e293b; --text: #f8fafc; --muted: #94a3b8; --border: #334155; --accent: #38bdf8;
+    }
+    :root[data-theme="light"] {
+      --bg: #f8fafc; --card: #ffffff; --text: #0f172a; --muted: #475569; --border: #cbd5e1; --accent: #0284c7;
+    }
+    body { margin: 0; font-family: system-ui, sans-serif; background: var(--bg); color: var(--text); }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 28px 16px 60px; }
+    .top { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin: 8px 0 16px; }
+    .controls { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
+    button { background: var(--card); color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 8px 12px; cursor: pointer; }
+    button.active { border-color: var(--accent); color: var(--accent); font-weight: 600; }
+    .grid { display: grid; grid-template-columns: 2fr 1fr; gap: 20px; }
+    @media (max-width: 800px) { .grid { grid-template-columns: 1fr; } }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; margin-bottom: 10px; }
+    a { color: var(--text); text-decoration: none; }
+    a:hover { color: var(--accent); text-decoration: underline; }
+    .tag { color: var(--accent); font-size: 0.85rem; font-weight: 600; margin-right: 6px; }
+    .notice { background: var(--card); border-left: 4px solid var(--accent); padding: 10px 14px; border-radius: 8px; font-size: 0.85rem; color: var(--muted); margin-bottom: 18px; }
+    @media print { .controls, #theme-btn { display: none; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <h1 style="margin:0;">금일 경제·정치 뉴스 TOP 10 & 관심 종목 5</h1>
+      <button id="theme-btn" type="button">라이트/다크 전환</button>
+    </div>
+    <div id="meta" class="meta"></div>
+    <div id="notice" class="notice"></div>
+
+    <div class="controls" id="news-filters">
+      <button data-cat="ALL" class="active" type="button">전체</button>
+      <button data-cat="경제·증시" type="button">경제·증시</button>
+      <button data-cat="정치·외교" type="button">정치·외교</button>
+    </div>
+
+    <div class="grid">
+      <section>
+        <h2>주요 뉴스 TOP 10</h2>
+        <div id="news-list"></div>
+      </section>
+      <aside>
+        <h2>관심·주목 종목 5</h2>
+        <div class="controls" id="market-filters">
+          <button data-mkt="ALL" class="active" type="button">전체</button>
+          <button data-mkt="미국" type="button">미국</button>
+          <button data-mkt="국내" type="button">국내</button>
+        </div>
+        <div id="stock-list"></div>
+      </aside>
+    </div>
+  </div>
+
+  <script>
+    const DATA = /*__BRIEFING_DATA__*/null;
+    let selectedCat = "ALL";
+    let selectedMkt = "ALL";
+
+    document.getElementById("theme-btn").addEventListener("click", () => {
+      const root = document.documentElement;
+      root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+    });
+
+    function render() {
+      if (!DATA) return;
+      document.getElementById("meta").textContent = `기준 시각: ${DATA.updated_at_kst || "-"}`;
+      document.getElementById("notice").textContent = DATA.disclaimer || "";
+
+      const newsEl = document.getElementById("news-list");
+      newsEl.innerHTML = "";
+      (DATA.news_top10 || [])
+        .filter((n) => selectedCat === "ALL" || n.category === selectedCat)
+        .forEach((n, idx) => {
+          const div = document.createElement("div");
+          div.className = "card";
+          div.innerHTML = `<span class="tag">${idx + 1}. [${n.category}]</span><a href="${n.link}" target="_blank" rel="noopener">${n.title}</a>`;
+          newsEl.appendChild(div);
+        });
+
+      const stockEl = document.getElementById("stock-list");
+      stockEl.innerHTML = "";
+      (DATA.watchlist_top5 || [])
+        .filter((s) => selectedMkt === "ALL" || s.market === selectedMkt)
+        .forEach((s) => {
+          const div = document.createElement("div");
+          div.className = "card";
+          div.innerHTML = `<div><strong>${s.name}</strong> <span class="tag">(${s.market})</span></div><div style="color:var(--muted);font-size:0.9rem;margin-top:4px;">${s.basis}</div>`;
+          stockEl.appendChild(div);
+        });
+    }
+
+    document.getElementById("news-filters").addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-cat]");
+      if (!btn) return;
+      selectedCat = btn.dataset.cat;
+      document.querySelectorAll("#news-filters button").forEach((b) => b.classList.toggle("active", b === btn));
+      render();
+    });
+
+    document.getElementById("market-filters").addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-mkt]");
+      if (!btn) return;
+      selectedMkt = btn.dataset.mkt;
+      document.querySelectorAll("#market-filters button").forEach((b) => b.classList.toggle("active", b === btn));
+      render();
+    });
+
+    render();
+  </script>
+</body>
+</html>
