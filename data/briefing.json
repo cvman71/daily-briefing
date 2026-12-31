@@ -1,42 +1,54 @@
 {
-  "updated_at_kst": "2026-12-30 11:55 KST",
+  "updated_at_kst": "2026-12-31 11:56 KST",
   "disclaimer": "자동 수집된 요약 및 관심 종목 목록이며 투자자문·매수 권유가 아닙니다.",
   "news_top10": [
     {
       "category": "경제·증시",
-      "title": "[마켓라이브]12월 30일 증시 - 한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10SVdkYy1hWEVsaVlaOUxtLUlSOWhxczFldncwd3RfSDZtdlUtWXRtc1hUS0JWQVhob2x3UVVFb3lWMzEwYl9PUmN2ZFZKeUtPMFJWdlI0Y09GQQ?oc=5",
-      "published": "Tue, 29 Dec 2026 22:57:53 GMT"
+      "title": "출발증시 2부 - 한국경제TV",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM0FUUWt6ZHYxNGIyeF81bmNSdzZkVlZJVkk0YUkwZUYwb2pVQ3pQbHNyWFloQ2lDMVJQR0VhYXptdGVNMDE2cmR3YW5TSlhuOUdVdXBfZ1VHQk5HNWRHcnpkYWluWmFFR1JIMHdLbmFqcndNcVh6X2hObDh0bG54X2pxSE04aFVOWTZKLUhoYkRuZFpnNFk0dGc2dklxejhFQk9B?oc=5",
+      "published": "Wed, 30 Dec 2026 13:26:12 GMT"
     },
     {
       "category": "경제·증시",
-      "title": "코스피 1.93% 반등해 5238.44 마감…코스닥 3.27% 급등 - 데일리25",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RQlJlU2dyQTBtMFF4YXdWVUY1bjdaWmdKNmJwTTdVUDg5eUFPSGJMMjN0YzZuUmxTVVJHVDk5eG9xY1BVNnRDS2YySFUzbU0ydkFMcTdSdmpqV21fUTJmbFZic2JUbDMtaEFxR01R?oc=5",
-      "published": "Tue, 29 Dec 2026 07:35:31 GMT"
+      "title": "[경제읽기] 증시 ’마지막 거래일’…美 반도체주 급락에 긴장 - 연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WVmdsYjlIVy1FdjVLSGc1bVVWNGphLWJDQnJtb0w5dmxyMC1lTThnR3JGYVF4OU5YcHBpY09nLUFHcFVwc0dvZTQxbUpXU2NkLWxuQlg1S3FKaEd6UGFGZXVnUUxWVzQ?oc=5",
+      "published": "Wed, 30 Dec 2026 04:31:00 GMT"
     },
     {
       "category": "경제·증시",
-      "title": "쿠바 공습에도 증시·유가 흔들림 없어...글로벌 경제 영향 '미미' - YTN",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YaGR4Z1Z1ckdFV3dCMDU5M1JZbURnYThqaWZUdndzcXVRUElzYi01MDY2bThXQWd6OVlraEVGSGtkRS1fVlB1T3dhZUFhc2laRFRBNEdWWmlGOVdld0E3Z2lublE1TmJvWG1uQktVQQ?oc=5",
-      "published": "Tue, 29 Dec 2026 05:35:00 GMT"
+      "title": "[N2 모닝 경제 브리핑-12월 31일] 美 증시, AI 투자 불안·긴축 우려에 3대 지수 사흘째 하락 - 뉴스투데이",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZdFpaaXkxMFZfWGt6TmRkaXZVSlhUelZIb05rZkxORVpZeXdUczV1NFdFTERPZldUbHRBWEFCZ1cyakZMbkJrSExoQUtUZldiNk9BaDZ6LUw?oc=5",
+      "published": "Wed, 30 Dec 2026 21:23:00 GMT"
     },
     {
       "category": "경제·증시",
-      "title": "[N2 모닝 경제 브리핑-12월 29일] 美 증시, 쿠바 공습·반도체 수출규제 우려에 3대 지수 하락…나스닥 0.38%↓ - 뉴스투데이",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LcjM4US05WFgzQnc3bVJOOWRVeDFQUHg1RzMwNWF6YURUT21mSDhkWWw5SXVlRU5GOG1tbjBhNTJzb1ItQ1ZCU1lfbUlmVmxWVEZDdmVEa3hyaGRibmc?oc=5",
-      "published": "Mon, 28 Dec 2026 22:08:31 GMT"
+      "title": "[위클리오늘] 국내 증시 연말 휴장···원·달러 환율 1330원대 - 위클리오늘",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QeEVMdE5pQnJJdzgxemJQQnRrYm5laTYzbm1lNDJ3TGJWS0ZCeXdrdFZReFdVZXpuWW1WR2lhX0U5RTBhRjJONkU0ZVNFWEpEVDBST3RqNi1ORGNKYWd5S2Q1LXpuamFQbU5MWjRn?oc=5",
+      "published": "Thu, 31 Dec 2026 00:38:51 GMT"
     },
     {
       "category": "경제·증시",
-      "title": "No.1 경제·증권 채널 : @HKWOWTV - 한국경제TV",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSTFVNWRYMFd3bUFQNXQ4OW9rRm1ELTNNSWlDSVk0QllxUmhkZVFrcDZUUVo2WnhQOTVYWno3b2gyOW5mU0dGVW1sNFJwYjFBVVM1Mlk4amFxQUM3aUxPSXJXTjMtT0RFRHNsMlNVb2N1cjRDYnN6SThmNmRNclcxOTlXbGJOZU9iSm5VVkdvX1FEeU5UdkVDU1JxVGl5YXRrcFA0?oc=5",
-      "published": "Tue, 29 Dec 2026 07:03:05 GMT"
+      "title": "[증시 PICK] 삼성전자·SK하이닉스 고점에 산 개미들 어쩌나…본전 찾으려면 각각 106%·160% 올라야 - 데일리25",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54ZXlKQzFYM3hYdHV2dWQyaWltbVUwWS1uRG13ZldUM0RLYVNpVkFEUndpNDFELWZRRTJJZk9jYzF6ZTE0TlVOWDMzaDMwa1pBaW5sQUppTHdiZ0lzR2dsanhHdzNXU3JKVmdXVFFR?oc=5",
+      "published": "Wed, 30 Dec 2026 22:13:27 GMT"
     },
     {
       "category": "경제·증시",
-      "title": "[경제읽기] 미중 무역휴전 연장…뉴욕증시, 연말 산타랠리 재개 - 연합뉴스TV",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iSll1WVBMeTRUUWFmVnZJNUpHclhTY1pJUUNNNUk4RzVaSjUtX2Q5TnVQMHp3VDN2YmNkVjhRTVZOMzZ1cXdWSURCRzdaLVlGaGwyakpISU5ubmtHdTN5ZllpX052NGM?oc=5",
-      "published": "Thu, 24 Dec 2026 04:07:00 GMT"
+      "title": "[2026 경제 결산 ②] 코스피 9,000에서 5,177까지…천당과 지옥을 오간 한국 증시 - https://www.climatepol.com/",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuVE1rOXM5aUE5Uk9HNWFtVDV4ZjFiTWlsYlp2OU5reWF6RzJhVGprYmJ3WE52NzRPSjVCTW5sWmIyODBMaHRkWE9vdENjSUlwSVZnaHBEWl92eFRsQ0tFUmc0NmR6dW4zb1RIdQ?oc=5",
+      "published": "Wed, 30 Dec 2026 23:18:39 GMT"
+    },
+    {
+      "category": "경제·증시",
+      "title": "뉴욕｜뉴욕증시 차트 개선…월가 \"내년 아직 안심 일러\" - OBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fY2IteURXcVpieDVLT3BsNk5tVWh3Y242WGM0UGFLSXZzVUhDUXZiYWdsaU5sYTZVcF93SGdVUHc4QWtwYW5uWE1ELXRzSEN3d0RWdmsyazFUemx3NGdjaHoxVXZRa05OZEE?oc=5",
+      "published": "Wed, 30 Dec 2026 16:07:29 GMT"
+    },
+    {
+      "category": "경제·증시",
+      "title": "올해 증시 마지막날에도…큰손들은 삼전닉스 '팔자' - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyQ09acG5EU2JneXpJYU0zMThSTk5RTlg1Q3dINW4xTmljN1pyd1dQWkotNklJN3o3WHJNNDBqd1o1dEFUYWNwYnZPQjBkMVF3OHFteG9vS1dfQQ?oc=5",
+      "published": "Wed, 30 Dec 2026 05:05:35 GMT"
     },
     {
       "category": "경제·증시",
@@ -49,18 +61,6 @@
       "title": "[알립니다] ‘2027 증시 대동제’ 엽니다 - 서울경제",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FV3ZTUkFQQnViWGZxbDFzVWRPYllGY1FnaGFPN3dRMENSSmppcDhaMnZteWx2OGZreEk5VkVFZkJIVU00ZDlWN0dKaGdFZm1kWVHSAVNBVV95cUxOZGw3eHA0dS1rZXhUaldnaHJMdDR6c19fM0R3UV9QNUJnMzIxR1N2ZGpJMkhibzhoUHh4RWRFM1NpSlZ3d1dHak0tTEF2bVdWMXQtVQ?oc=5",
       "published": "Mon, 28 Dec 2026 08:48:41 GMT"
-    },
-    {
-      "category": "경제·증시",
-      "title": "반도체·증시·부동산, 내년 어떻게?…경제부총리에게 듣는다 - KBS 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yRnl5cmVzYXpfT3pCbXp4VERncVhTSWVkeVlJdkRVd1R2LVBIb1NQdW53cHhMc2I5ZTJXRnkwRkJfSF9NbmZRUUN1LVR0WUFFb3JHbXVzVUwzdnc?oc=5",
-      "published": "Tue, 22 Dec 2026 12:36:00 GMT"
-    },
-    {
-      "category": "경제·증시",
-      "title": "[경제읽기] 美 대중국 반도체 수출규제 강화…내년 증시 전망은 - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LdDJVeUdlVkNWa1BPN3VUaTV2Sm9VdnNSY3FRd0ZxR0ZKUFZvZVJRNE8tT19yOVlndlJqQzFBcVpDNERzLVJ5cmZjWUd1b2VnUTRLZ3F6ZGJXR0XSAWBBVV95cUxOUnhJOXJLV2szcWlxazYzNFgtYkJyd09BUUxiNUoxZ09Yai1vbE05V25VODI0ZFJxRHhaVnFwZlh4Wmtmd3pScjN4cUwyS3hfRV9scXR4STRMeFo2Rmh5dDA?oc=5",
-      "published": "Tue, 22 Dec 2026 04:04:26 GMT"
     }
   ],
   "watchlist_top5": [
